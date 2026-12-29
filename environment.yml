@@ -1,0 +1,17 @@
+# Python packages for the notebooks:
+#   conda env create -f environment.yml
+#   conda activate biomed-sigproc
+name: biomed-sigproc
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - pywavelets
+  - jax
+  - jupyterlab
+  - ipykernel
